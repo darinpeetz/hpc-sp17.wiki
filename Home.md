@@ -1,33 +1,51 @@
-[![](https://bytebucket.org/davis68/resources/raw/f7c98d2b95e961fae257707e22a58fa1a2c36bec/logos/baseline_cse_wdmk.png?token=be4cc41d4b2afe594f5b1570a3c5aad96a65f0d6)](http://cse.illinois.edu/training)
+## High-Performance Computing Workshops
+##### [Computational Science and Engineering](http://cse.illinois.edu/)
 
-# Introduction to Bash (The Linux Command Line)
+### Foreword
 
-![](./img/dilbert-1486.strip.gif)
+This workshop series will introduce you to basic concepts in High-Performance Computing.  If you need to use a cluster, this is a great way to get up to speed on how things work and why.
 
-## <a name="contents"></a>Contents
-- **<a style="text-decoration:none;" href="./bash_multi_1.html">Introduction</a>**
-
-- **<a style="text-decoration:none;" href="./bash_multi_2.html">Files and Directories</a>**
-
-- **<a style="text-decoration:none;" href="./bash_multi_3.html">Manipulating Files and Directories</a>**
-
-- **<a style="text-decoration:none;" href="./bash_multi_4.html">Pipes and Filters</a>**
-
-- **<a style="text-decoration:none;" href="./bash_multi_5.html">Shell Scripts</a>** 
-
-- **<a style="text-decoration:none;" href="./bash_multi_6.html">Finding Things</a>**
+Any Unix-based machine has everything we need for the workshop. If you plan to use your personal laptop that runs Windows, you should install a terminal emulator, such as [MobaXterm](http://mobaxterm.mobatek.net/).
 
 
-<!--
-<p style="text-align:right; font-weight:bold;font-size:30px;"><a style="text-decoration:none;" href="./bash_0.html"> Next </a></p>
--->
+### Location
 
-<br>
-<table style="width:100%; border-collapse: collapse; border:0px solid black;" >
-<tr style="border:0px solid black; border-top:1px solid #CCC; line-height:300%;">
-<td style=" border:0px solid black; text-align:center; font-size:20px;"><a style="text-decoration:none;" href="./bash_multi.html">Contents</a></td>
-<td style=" border:0px solid black;"></td>
-<td style=" border:0px solid black; text-align:center; font-size:20px; color:#888;">⬅ Previous</td>
-<td style=" border:0px solid black; text-align:center; font-size:20px;"><a style="font-weight:bold;" href="./bash_multi.html">Contents</a></td>
-<td style="border:0px solid black; text-align:center; font-size:20px;"><a style="text-decoration:none;" href="./bash_multi_1.html">Next ➡</a></td>
-</table>
+All workshops will be held in the EWS computer laboratory, [L520](http://ada.fs.illinois.edu/0210PLANB.html) [Digital Computer Laboratory](http://ada.fs.illinois.edu/0210.html).
+
+**There is no sign-up for this series—walk-ins are welcome and encouraged!**
+
+L520 DCL can be a little tricky to find if you haven't been there before. It's located in the basement, and can be accessed by going down the main staircase in DCL and turning right.
+
+
+### Topics
+
+#### Introduction to the Command Line
+
+**Feb. 16, 11:00 a.m.–1:00 p.m.**
+
+Bash
+
+#### Basics of Cluster Computing
+
+**Feb. 23, 11:00 a.m.–1:00 p.m.**
+
+Featuring Campus Cluster
+
+#### Scientific Computing on a Cluster
+
+**Mar. 2, 11:00 a.m.–1:00 p.m.**
+
+Featuring Campus Cluster
+
+#### Threaded Parallel Computing for Engineers
+
+**Mar. 9, 11:00 a.m.–1:00 p.m.**
+
+OpenMP
+
+#### Distributed Parallel Computing for Engineers
+
+**Mar. 16, 11:00 a.m.–1:00 p.m.**
+
+MPI
+
